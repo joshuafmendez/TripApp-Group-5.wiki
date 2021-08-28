@@ -11,7 +11,6 @@ users
 * Year 
 * Make
 * Model
-
 4. A user should be able create a trip based on the following:
 * business_use	
 * car_id	
@@ -20,11 +19,9 @@ users
 * reason		
 * start_odometer
 * stop_odometer
-
 5. A user should be able to search through the list of trips and 
 * edit a specific trip
 * delete that specific trips
-
 6. A user should be able to favorite a trip for unfinished or incorrect trip information.
 7. A user should be able see their favorite trips.
 8. A user should be able to see a favorite trip and edit the trip to confirm details.
