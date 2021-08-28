@@ -4,8 +4,8 @@
 | -----------    | -----------              |
 | /signup        | POST /users              |
 | /login         | GET /users               |
-| /cars/new      | POST /cars               |  
-| /cars          | GET /cars                |
+| /trips/new     | POST /cars               |  
+| /trips         | GET /cars                |
 | /cars/:id      | GET /cars/:id            |
 |                | DELETE /cars/:id         |
 |                | POST /favorites/:car_id  |
