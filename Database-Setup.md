@@ -10,23 +10,33 @@
 ### cars 
 | Column Name   | Datatype    | Constraints        |
 | -----------   | ----------- | -----------        |
-| business_use  | BOOLEAN     | not null           |
+| id            | INT         | unique             |
 | make          | TEXT        | not null           |
 | model         | TEXT        | not null           |
 | year          | INT         | not null           |
 | mileage       | INT         |                    |
 | vin           | VARCHAR(55) | not null           |
 | doors         | INT         |                    |
-| transmission  | ENUM        | [manual, automatic]|    
+| transmission  | ENUM        | [manual, automatic]|
 
-### car_images
-| Column Name | Datatype    | Constraints         |
-| ----------- | ----------- | -----------         |
-| car_id      | INT         | f_key: ref (cars.id)|
-| image_url   | INT         |                     | 
+### gas
+| Column Name   | Datatype    | Constraints         |
+| -----------   | ----------- | -----------         |
+| id            | INT         | not null            |
+| car_id        | INT         | f_key: ref (cars.id)|
+| gas_spent     | INT         | not null            |
 
-### favorites 
+### trips
+| Column Name   | Datatype    | Constraints         |
+| -----------   | ----------- | -----------         |
+| id            | INT         | not null            |
+| business_use  | BOOLEAN     | not null            |
+| miles         | INT         | not null            |
+| gas_id        | INT         | f_key: ref (gas.id) |
+| car_id        | INT         | f_key: ref (cars.id)|
+
+### save 
 | Column Name | Datatype    | Constraints          |
 | ----------- | ----------- | -----------          |
-| car_id      | INT         | f_key: ref (cars.id) |
+| trip_id     | INT         | f_key: ref (trip.id) |
 | user_id     | INT         | f_key: ref (users.id)|
