@@ -1,5 +1,5 @@
 # MVP Stories
-gas
+
 1. This app should be a mobile app.
 2. A user should be able to create an account. 
 3. A user should be able to login. 
@@ -30,6 +30,7 @@ gas
 * car_id	
 * gas_spent
 * date	
+
 9. A user should be able to search through the list of gas expenses
 * A user should be able to edit a specific gas expenses
 * A user should be able to delete that specific gas expenses
