@@ -1,13 +1,13 @@
 # MVP Stories
 gas
-
-1. A user should be able to create an account. 
-2. A user should be able to login. 
-3. A user should be able create a car for use:
+1. This app should be a mobile app.
+2. A user should be able to create an account. 
+3. A user should be able to login. 
+4. A user should be able create a car for use:
 * Year 
 * Make
 * Model
-4. A user should be able create a trip based on the following:
+5. A user should be able create a trip based on the following:
 * business_use	
 * car_id	
 * miles	
@@ -17,12 +17,19 @@ gas
 * stop_odometer
 * favorite
 
-5. A user should be able to search through the list of trips
+6. A user should be able to search through the list of trips
 * A user should be able to mark/unmark trip as favorite.
 * A user should be able to edit a specific trip
 * A user should be able to delete that specific trip
 * A user should be able to get details on a specific trip
 
-6. A user should be able see their favorite trips.
+7. A user should be able see their favorite trips.
 
-7. A user should be able to generate pdf of the trips.
+8. A user should be able to search through the list of trips
+* business_use	
+* car_id	
+* gas_spent
+* date	
+
+
+9. A user should be able to generate pdf of trips and gas expenses.
