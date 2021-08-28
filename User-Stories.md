@@ -1,5 +1,12 @@
 # MVP Stories 
 
+
+cars
+trips
+gas
+receipts
+users
+
 1. A user should be able to create an account. 
 2. A user should be able to login. 
 3. A user should be able to list their car for sale with specific fields including:
