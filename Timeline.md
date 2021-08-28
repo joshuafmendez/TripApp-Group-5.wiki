@@ -18,8 +18,8 @@
 * Cars show page (2 days) 
 * Cars show page integration (1 day)
 
-3. **Gas full CRUD** (w/out images) (11 days) 
-* Gas creation form (2 days) 
+3. **Gas full CRUD** (w/out images) (10 days) 
+* Gas creation form (1 days) 
 * Database schema (1 day) 
 * Backend routes and logic (2 days) 
 * Gas index page (2 days) 
