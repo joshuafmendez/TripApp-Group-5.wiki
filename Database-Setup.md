@@ -46,6 +46,7 @@
 | reason         | TEXT        |                     |
 | start_odometer | INT         |                     |
 | stop_odometer  | INT         |                     |
+| favorite       | BOOLEAN     |                     |
 
 ### connected_tables
 | Column Name   | Datatype    | Constraints          |
@@ -53,13 +54,5 @@
 | id            | INT         | unique               |
 | user_id       | INT         | f_key: ref (user.id) |
 | car_id        | INT         | f_key: ref (cars.id) |
-
-### saved_trips 
-| Column Name | Datatype    | Constraints          |
-| ----------- | ----------- | -----------          |
-| id          | INT         | unique               |
-| trip_id     | INT         | f_key: ref (trip.id) |
-| user_id     | INT         | f_key: ref (users.id)|
-
 
 ***f_key = foreign key***
