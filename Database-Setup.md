@@ -32,6 +32,8 @@
 | id            | INT         | not null            |
 | business_use  | BOOLEAN     | not null            |
 | miles         | INT         | not null            |
+| date          | INT         | not null            |
+| reason        | TEXT        |                     |
 
 ### connected_tables
 | Column Name   | Datatype    | Constraints          |
