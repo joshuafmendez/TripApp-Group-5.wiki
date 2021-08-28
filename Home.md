@@ -1,1 +1,1 @@
-Welcome to the MilageApp-Group-5 wiki!
+Welcome to the TripApp-Group-5 wiki!
