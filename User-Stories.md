@@ -1,9 +1,5 @@
 # MVP Stories
-
-cars
-trips
 gas
-users
 
 1. A user should be able to create an account. 
 2. A user should be able to login. 
