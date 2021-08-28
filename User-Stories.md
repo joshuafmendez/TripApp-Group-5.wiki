@@ -25,11 +25,13 @@ gas
 
 7. A user should be able see their favorite trips.
 
-8. A user should be able to search through the list of trips
+8. A user should be able to create a gas expenses based on the following:
 * business_use	
 * car_id	
 * gas_spent
 * date	
+9. A user should be able to search through the list of gas expenses
+* A user should be able to edit a specific gas expenses
+* A user should be able to delete that specific gas expenses
 
-
-9. A user should be able to generate pdf of trips and gas expenses.
+10. A user should be able to generate pdf of trips and gas expenses.
