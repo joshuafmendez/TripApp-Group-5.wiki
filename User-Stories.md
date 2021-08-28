@@ -1,10 +1,8 @@
-# MVP Stories 
-
+# MVP Stories
 
 cars
 trips
 gas
-receipts
 users
 
 1. A user should be able to create an account. 
@@ -13,13 +11,6 @@ users
 * Year 
 * Make
 * Model
-* Color
-* Mileage 
-* VIN 
-* Doors 
-* Transmission
-* MPG
-* Images
 4. A user should be able to search through cars for sale with search parameters.
 5. A user should be able to favorite/unfavorite cars. 
 6. A user should be able see their favorited cars. 
