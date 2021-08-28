@@ -1,3 +1,3 @@
-# CarApp
+# TripApp
 
-CarApp aims to remove the hassle of buying and selling cars by adding custom features that will connect more accurately than current solutions, buyers to sellers. The app will offer a wide array of features that will make the buying/selling transaction seamless. Buyers and sellers will be pre-vetted, and there will be an option of a virtual "showing" of the car. This will remove the need for buyers or sellers to have to meet in person, or deal with dealerships. 
+TripApp aims to remove the hassle of using pen and paper or having to be home on a computer to track mileage and gas expenses. The app will offer a wide array of features that will create convenience adding trip information that contains mileage and gas expenses and converting it to a pdf format. Users will be able to generate a pdf files of trip summaries on a monthly or yearly bases. This will remove the need of using a computer or having pen and paper at all times, becoming eco friendly as well.
