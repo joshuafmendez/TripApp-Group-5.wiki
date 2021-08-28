@@ -8,16 +8,16 @@
 | name        | VARCHAR(100)| not null    | 
 
 ### cars 
-| Column Name | Datatype    | Constraints        |
-| ----------- | ----------- | -----------        |
-| make        | TEXT        | not null           |
-| model       | TEXT        | not null           |
-| year        | INT         | not null           |
-| mileage     | INT         |                    |
-| color       | TEXT        |                    |
-| vin         | VARCHAR(55) | not null           |
-| doors       | INT         |                    |
-| transmission| ENUM        | [manual, automatic]|    
+| Column Name  | Datatype    | Constraints        |
+| -----------  | ----------- | -----------        |
+| businessUse  | BOOLEAN     | not null           |
+| make         | TEXT        | not null           |
+| model        | TEXT        | not null           |
+| year         | INT         | not null           |
+| mileage      | INT         |                    |
+| vin          | VARCHAR(55) | not null           |
+| doors        | INT         |                    |
+| transmission | ENUM        | [manual, automatic]|    
 
 ### car_images
 | Column Name | Datatype    | Constraints         |
