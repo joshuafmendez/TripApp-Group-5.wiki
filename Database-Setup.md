@@ -32,8 +32,14 @@
 | id            | INT         | not null            |
 | business_use  | BOOLEAN     | not null            |
 | miles         | INT         | not null            |
+
+### connected_tables
+| Column Name   | Datatype    | Constraints         |
+| -----------   | ----------- | -----------         |
+| id            | INT         | not null            |
 | gas_id        | INT         | f_key: ref (gas.id) |
 | car_id        | INT         | f_key: ref (cars.id)|
+| trip_id       | INT         | f_key: ref (trip.id)|
 
 ### save 
 | Column Name | Datatype    | Constraints          |
