@@ -19,13 +19,14 @@ users
 * reason		
 * start_odometer
 * stop_odometer
+* favorite
+
 5. A user should be able to search through the list of trips
+* A user should be able to mark/unmark trip as favorite.
 * edit a specific trip
 * delete that specific trip
 * get details on a specific trip
 
 6. A user should be able see their favorite trips.
 
-7. A user should be able to mark/unmark trip as favorite.
-
-8. A user should be able to generate pdf of the trips.
+7. A user should be able to generate pdf of the trips.
