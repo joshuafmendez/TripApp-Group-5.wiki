@@ -39,7 +39,7 @@
 * Adding favoriting functionality to car show page (1 day) 
 * Building the favorites index page (1 day) // should be same CarsList component as index page
 
-## Stretch Features
+### Stretch Features
 1. **Image uploading** (6 days) 
 * Learning about hosting on AWS S3 (2 days) or Firebase Cloud Services(2 days)
 * Adding upload functionality to form (1 day) 
