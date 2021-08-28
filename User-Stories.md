@@ -23,9 +23,9 @@ users
 
 5. A user should be able to search through the list of trips
 * A user should be able to mark/unmark trip as favorite.
-* edit a specific trip
-* delete that specific trip
-* get details on a specific trip
+* A user should be able to edit a specific trip
+* A user should be able to delete that specific trip
+* A user should be able to get details on a specific trip
 
 6. A user should be able see their favorite trips.
 
