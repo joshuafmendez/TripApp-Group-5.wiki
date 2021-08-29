@@ -52,7 +52,12 @@
 2. **Email Campaigning**
 * Monthly reports for mileages sent by email
 
-3. **Multi-language support**
+3. **Google Maps distance**
+* Add option of manual/automatic select to check the mileage
+* Start button helps start geolocation of the start automatically
+* End button calculates the mileage based on Google Maps distance
+
+4. **Multi-language support**
 * User can define the language by language id
 * Database schema (1 day)
 * Backend logic (2 days)
