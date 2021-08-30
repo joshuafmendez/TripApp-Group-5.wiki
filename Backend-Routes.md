@@ -14,6 +14,3 @@
 | GET         | Gas         | SHOW        | /gas/:id           |
 | DELETE      | Gas         | DESTROY     | /gas/:id           |
 | PUT         | Gas         | UPDATE      | /gas/:id           |
-| POST        | Save        | CREATE      | /save/:trip_id     |
-| DELETE      | Save        | DESTROY     | /save/:trip_id     |  
-| GET         | Save        | INDEX       | /save              |
