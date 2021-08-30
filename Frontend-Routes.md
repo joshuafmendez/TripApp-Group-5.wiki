@@ -21,5 +21,3 @@
 |                 | POST /save/:car_id       |
 |                 | DELETE /save/:car_id     | 
 | /trips/:id/edit | UPDATE /trips/:id        |
-| /save           | GET /save                | 
-|                 | DELETE /save/:trip_id     |
