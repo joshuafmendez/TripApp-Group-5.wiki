@@ -4,6 +4,7 @@
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
 | email       | VARCHAR(100)| unique      |
+| UID         | VARCHAR(100)| unique      |
 | pw_hash     | TEXT        | not null    |
 | name        | VARCHAR(100)| not null    | 
 
@@ -33,7 +34,7 @@
 | -----------   | ----------- | -----------          |
 | id            | INT         | unique               |
 | receipt_url   | TEXT        |                      |
-| gas_id        | INT         | f_key: ref (cars.id) |
+| gas_id        | INT         | f_key: ref (gas.id) |
 
 ### trips
 | Column Name    | Datatype    | Constraints         |
