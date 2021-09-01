@@ -16,9 +16,8 @@
 | model         | TEXT        |                    |
 | year          | INT         |                    |
 | odometer      | INT         |                    |
-| vin           | VARCHAR(55) |                    |
 | doors         | INT         |                    |
-| transmission  | ENUM        | [manual, automatic]|
+
 
 ### gas
 | Column Name   | Datatype    | Constraints         |
