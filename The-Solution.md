@@ -13,4 +13,6 @@ This app can also be used for non-business purposes, since we will give an optio
 Stretch features:
 * Adding all other vehicle expenses, not just gas
 * Adding storage option for scanned receipts, perhaps through Firebase cloud options, receipts are must according to IRS
-* Adding manual or auto populate option for mileage entry. If auto populate is chosen, user can mileage by just pressing start, Google Maps gets activated and keeps track of miles, user needs to press finish at the end of the business trip.
+* Adding manual or auto populate option for mileage entry. If auto populate is chosen, user can mileage by just pressing start, Google Maps gets activated and keeps track of miles, user needs to press finish at the end of the business trip
+* Emailing pdf reports to users on a monthly or yearly basis
+* Multi-language support
