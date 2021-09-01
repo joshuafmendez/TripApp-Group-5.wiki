@@ -8,7 +8,7 @@ TripApp aims to remove the hassle of using pen and paper or having to be home on
 
 The same applies to vehicle use expenses. At the end of the each month user has a choice to create a pdf report that will have a table for mileage and another one for gas (MVP currently, time provided, other expenses will be added) expenses. They will have choice to generate yearly detailed tables for those two categories. This solves several problems at the same time: no need to have pen and paper or a computer at all times, keeping all records in your mobile phone, generate reports necessary for filing tax at the end of the year or on a monthly basis. These reports will eliminate the stress of having to look for mileage and vehicle use expenses while filing income tax on your own or through accountant.
 
-This app can also be used for non-business purposes, since we will give an option of generating reports for personal trips. Users can keep track of their mileage, gas or other expenses by choice.
+This app can also be used for non-business purposes, since we will give an option of generating reports for personal trips. Users can keep track of their mileage, gas or other expenses by choice. Being able to search through trips to see both your personal and business related trip expenses or mileage, helps you analyze your driving and spending habits and lets you optimize your trip expenses. Being able to add a certain trip as favorite could be related to specific reasons, such as extra long trip, extra expenses made due to certain circumstances, uncertain data entry, etc.
 
 Stretch features:
 * Adding all other vehicle expenses, not just gas
