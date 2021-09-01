@@ -1,6 +1,6 @@
 # MVP Stories
 
-1. This app should be a mobile app.
+1. This app will be mobile-optimized web app.
 2. A user should be able to create an account. 
 3. A user should be able to login. 
 4. A user should be able create a car for use:
