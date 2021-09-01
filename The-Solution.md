@@ -1,6 +1,6 @@
 # TripApp
 
-TripApp aims to remove the hassle of using pen and paper or having to be home on a computer to track mileage, gas and time provided, other vehicle expenses. The app will offer a wide array of features that will create the convenience of adding trip information more easily right in your cell phone. The forms in the app will have all necessary fields for mileage and vehicle use expenses record-keeping. They will let you choose from the dropdown menu when possible, e.g.:
+TripApp aims to remove the hassle of using pen and paper or having to be home on a computer to track mileage, gas, (and time provided), other vehicle expenses. The app will offer a wide array of features that will create the convenience of adding trip information more easily right in your cell phone. The forms in the app will have all necessary fields for mileage and vehicle use expenses record-keeping. They will let you choose from the dropdown menu when possible, e.g.:
 * choose which car you are driving today (we have more than one car entry option), 
 * whether the trip is for business or personal reasons, 
 * calendar to choose date from, 
@@ -13,6 +13,6 @@ This app can also be used for non-business purposes, since we will give an optio
 Stretch features:
 * Adding all other vehicle expenses, not just gas
 * Adding storage option for scanned receipts, perhaps through Firebase cloud options, receipts are must according to IRS
-* Adding manual or auto populate option for mileage entry. If auto populate is chosen, user can mileage by just pressing start, Google Maps gets activated and keeps track of miles, user needs to press finish at the end of the business trip
+* Adding manual or auto populate option for mileage entry. If auto populate is chosen, user can track mileage by just pressing start, Google Maps gets activated and keeps track of miles, user needs to press finish at the end of the business trip
 * Emailing pdf reports to users on a monthly or yearly basis
 * Multi-language support
